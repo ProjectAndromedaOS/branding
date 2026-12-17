@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" role="img">
+  <title>Andromeda palette</title>
+  <rect x="0" y="0" width="250" height="300" fill="#6255FF"/>
+  <text x="15" y="250" fill="#F3F6FF" font-family="Lato, sans-serif" font-size="22">Cosmic Violet</text>
+  <text x="15" y="280" fill="#F3F6FF" font-family="Lato, sans-serif" font-size="20">#6255FF</text>
+  <rect x="250" y="0" width="250" height="300" fill="#58E8FF"/>
+  <text x="265" y="250" fill="#101321" font-family="Lato, sans-serif" font-size="22">Nebula Cyan</text>
+  <text x="265" y="280" fill="#101321" font-family="Lato, sans-serif" font-size="20">#58E8FF</text>
+  <rect x="500" y="0" width="250" height="300" fill="#101321"/>
+  <text x="515" y="250" fill="#F3F6FF" font-family="Lato, sans-serif" font-size="22">Deep Space</text>
+  <text x="515" y="280" fill="#F3F6FF" font-family="Lato, sans-serif" font-size="20">#101321</text>
+  <rect x="750" y="0" width="250" height="300" fill="#F3F6FF"/>
+  <text x="765" y="250" fill="#101321" font-family="Lato, sans-serif" font-size="22">Stellar White</text>
+  <text x="765" y="280" fill="#101321" font-family="Lato, sans-serif" font-size="20">#F3F6FF</text>
+</svg>

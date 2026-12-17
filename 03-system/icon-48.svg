@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" width="48" height="48"><title>Andromeda — Particle Orbit</title>
+<defs><linearGradient id="a" x1="0" y1="1" x2="0.85" y2="0"><stop stop-color="#6255FF"/><stop offset="1" stop-color="#58E8FF"/></linearGradient></defs>
+<path fill="url(#a)" d="M256.00 56.00 L139.31 278.13 L156.06 272.40 L174.71 267.01 L194.14 262.35 L215.40 258.26 L256.00 178.00 L292.87 250.88 L327.02 251.07 L359.59 253.20Z M383.55 298.80 L370.79 296.28 L354.06 294.68 L336.08 294.21 L315.09 294.81 L342.00 348.00 L349.76 350.33 L364.72 341.55 L377.15 333.29 L387.10 325.52 L394.02 318.73Z M422.00 372.00 L412.90 354.68 L393.19 363.36Z M170.00 348.00 L183.80 320.72 L155.63 331.91 L130.61 344.23 L108.04 358.05 L90.16 371.95Z"/>
+<circle cx="65" cy="350" r="9" fill="#6167ff"/>
+<circle cx="88" cy="334" r="11.5" fill="none" stroke="#606eff" stroke-width="3"/>
+<circle cx="117" cy="319" r="15" fill="#6076ff"/>
+<circle cx="148" cy="305" r="11" fill="none" stroke="#5f7fff" stroke-width="6"/>
+<circle cx="179" cy="294" r="15" fill="#5f88ff"/>
+<circle cx="210" cy="285" r="11.5" fill="none" stroke="#5e90ff" stroke-width="3"/>
+<circle cx="239" cy="279" r="13" fill="#5e97ff"/>
+<circle cx="268" cy="276" r="9" fill="none" stroke="#5d9dff" stroke-width="6"/>
+<circle cx="296" cy="273" r="13" fill="#5da3ff"/>
+<circle cx="325" cy="273" r="11" fill="none" stroke="#5ca9ff" stroke-width="4"/>
+<circle cx="355" cy="275" r="14" fill="#5caeff"/>
+<circle cx="385" cy="279" r="10" fill="none" stroke="#5cb4ff" stroke-width="6"/>
+<circle cx="414" cy="287" r="14" fill="#5bb8ff"/>
+<circle cx="443" cy="302" r="9.5" fill="none" stroke="#5bbbff" stroke-width="3"/>
+<circle cx="425" cy="327" r="7.5" fill="none" stroke="#5cb2ff" stroke-width="5"/>
+<circle cx="401" cy="341" r="10" fill="#5caaff"/>
+<circle cx="376" cy="353" r="7" fill="none" stroke="#5da3ff" stroke-width="4"/>
+<circle cx="352" cy="364" r="8" fill="#5d9cff"/>
+<circle cx="329" cy="373" r="4.5" fill="none" stroke="#5e96ff" stroke-width="3"/>
+<circle cx="310" cy="380" r="4" fill="#5e91ff"/>
+<circle cx="292" cy="386" r="2.6" fill="#5e8cff"/>
+</svg>
